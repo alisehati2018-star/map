@@ -1,0 +1,14 @@
+[20-Oct-2024 06:55:25 Asia/Tehran] PHP Notice:  Undefined variable: _SESSION in /home/qeshmgps/public_html/libs/lib-users.php on line 12
+[20-Oct-2024 06:55:25 Asia/Tehran] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/qeshmgps/public_html/libs/lib-users.php on line 22
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Notice:  Undefined variable: _SESSION in /home/qeshmgps/public_html/libs/lib-users.php on line 12
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/qeshmgps/public_html/libs/lib-users.php on line 22
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Notice:  Undefined variable: _SESSION in /home/qeshmgps/public_html/libs/lib-users.php on line 12
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/qeshmgps/public_html/libs/lib-users.php on line 22
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Notice:  Undefined variable: _SESSION in /home/qeshmgps/public_html/libs/lib-users.php on line 12
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/qeshmgps/public_html/libs/lib-users.php on line 22
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Notice:  Undefined variable: _SESSION in /home/qeshmgps/public_html/libs/lib-users.php on line 12
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/qeshmgps/public_html/libs/lib-users.php on line 22
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Notice:  Undefined variable: _SESSION in /home/qeshmgps/public_html/libs/lib-users.php on line 12
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/qeshmgps/public_html/libs/lib-users.php on line 22
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Notice:  Undefined variable: _SESSION in /home/qeshmgps/public_html/libs/lib-users.php on line 12
+[20-Oct-2024 06:55:27 Asia/Tehran] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/qeshmgps/public_html/libs/lib-users.php on line 22
